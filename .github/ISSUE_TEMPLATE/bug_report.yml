@@ -1,0 +1,55 @@
+name: Bug report
+description: Tell me what broke or what file would not convert.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying SnapSquish. Please do not attach personal photos or share test codes here.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model
+      placeholder: e.g. Pixel 7a
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: e.g. Android 14
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: SnapSquish version
+      placeholder: e.g. 1.3.0
+  - type: dropdown
+    id: file_type
+    attributes:
+      label: What kind of file was it?
+      options:
+        - HEIC or HEIF
+        - JPG
+        - PNG
+        - WebP
+        - PDF export
+        - Other or not sure
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Tell me the size limit you picked and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to try again
+      placeholder: |
+        1. Open SnapSquish
+        2. Pick this photo
+        3. Choose 200 KB
+        4. Tap Convert
