@@ -1,0 +1,19 @@
+name: Feedback or feature idea
+description: Share what was confusing or what you want next.
+title: "[Feedback] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: trying
+    attributes:
+      label: What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: got_in_way
+    attributes:
+      label: What got in the way?
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model and Android version (optional)
