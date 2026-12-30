@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: SnapSquish on Google Play
+    url: https://play.google.com/store/apps/details?id=com.snapsquish.app
+    about: Download or update SnapSquish.
+  - name: Email support
+    url: mailto:astraiva.apps@gmail.com
+    about: Send a bug report or question by email.
